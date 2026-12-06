@@ -82,6 +82,8 @@
     border-right: 1px solid var(--border-nebula);
     padding: 26px 18px;
     z-index: 10;
+    display: flex;
+    flex-direction: column;
   }
 
   .brand {
@@ -194,6 +196,70 @@
     border-left-color: var(--accent-lilac);
   }
 
+  /* Sidebar Buy Card */
+  .sidebar-buy-card {
+    margin-top: auto;
+    padding: 14px;
+    border-radius: 11px;
+    background: linear-gradient(155deg, rgba(88, 28, 135, 0.34), rgba(20, 14, 42, 0.92));
+    border: 1px solid var(--border-bright);
+    box-shadow: 0 6px 24px rgba(109, 40, 217, 0.22);
+  }
+
+  .sidebar-buy-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 6px;
+  }
+
+  .sidebar-buy-title {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--text-white);
+  }
+
+  .sidebar-buy-price {
+    font-size: 11.5px;
+    font-weight: 700;
+    color: #f5d0fe;
+    background: rgba(147, 51, 234, 0.35);
+    border: 1px solid rgba(216, 180, 254, 0.35);
+    padding: 1.5px 8px;
+    border-radius: 999px;
+  }
+
+  .sidebar-buy-desc {
+    font-size: 12px;
+    color: var(--text-soft-purple);
+    line-height: 1.45;
+    margin-bottom: 11px;
+  }
+
+  .sidebar-buy-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    width: 100%;
+    padding: 8px 12px;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #9333ea, #6d28d9);
+    color: #ffffff;
+    font-size: 12.5px;
+    font-weight: 700;
+    text-decoration: none;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    box-shadow: 0 4px 16px rgba(147, 51, 234, 0.4);
+    transition: transform 0.18s ease, box-shadow 0.18s ease, filter 0.18s ease;
+  }
+
+  .sidebar-buy-btn:hover {
+    transform: translateY(-1px);
+    filter: brightness(1.08);
+    box-shadow: 0 6px 22px rgba(192, 132, 252, 0.52);
+  }
+
   /* Main content column */
   main.content {
     flex: 1;
@@ -234,7 +300,69 @@
   .subtitle {
     font-size: 15.5px;
     color: var(--text-soft-purple);
+    margin-bottom: 22px;
+  }
+
+  /* Hero CTA Row */
+  .hero-cta-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
     margin-bottom: 28px;
+  }
+
+  .btn-primary-cosmic {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    padding: 11px 22px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #9333ea, #6d28d9);
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    box-shadow: 0 4px 22px rgba(147, 51, 234, 0.45);
+    transition: transform 0.18s ease, box-shadow 0.18s ease, filter 0.18s ease;
+  }
+
+  .btn-primary-cosmic:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.08);
+    box-shadow: 0 8px 28px rgba(192, 132, 252, 0.55);
+  }
+
+  .btn-price-pill {
+    font-size: 12px;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background: rgba(10, 7, 24, 0.55);
+    color: #f5d0fe;
+    border: 1px solid rgba(245, 208, 254, 0.3);
+  }
+
+  .btn-secondary-cosmic {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 11px 18px;
+    border-radius: 10px;
+    background: rgba(23, 16, 48, 0.8);
+    color: var(--accent-lavender);
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    border: 1px solid var(--border-bright);
+    transition: background 0.18s ease, color 0.18s ease, transform 0.18s ease;
+  }
+
+  .btn-secondary-cosmic:hover {
+    background: rgba(147, 51, 234, 0.22);
+    color: #ffffff;
+    transform: translateY(-2px);
   }
 
   h2 {
@@ -330,6 +458,84 @@
     color: var(--text-soft-purple);
     margin: 0;
     line-height: 1.5;
+  }
+
+  /* Pricing Card */
+  .pricing-card {
+    background: linear-gradient(150deg, rgba(35, 20, 72, 0.85), rgba(14, 10, 30, 0.92));
+    border: 1px solid var(--border-bright);
+    border-radius: 14px;
+    padding: 26px 28px;
+    margin-top: 18px;
+    box-shadow: 0 10px 36px rgba(88, 28, 135, 0.28);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+    flex-wrap: wrap;
+  }
+
+  .pricing-info {
+    flex: 1;
+    min-width: 260px;
+  }
+
+  .pricing-badge {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #f5d0fe;
+    background: rgba(147, 51, 234, 0.32);
+    border: 1px solid rgba(216, 180, 254, 0.35);
+    padding: 3px 10px;
+    border-radius: 999px;
+    margin-bottom: 10px;
+  }
+
+  .pricing-title {
+    font-size: 21px;
+    font-weight: 800;
+    color: var(--text-white);
+    margin-bottom: 8px;
+  }
+
+  .pricing-perks {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .pricing-perks li {
+    font-size: 13.5px;
+    color: var(--text-soft-purple);
+    margin-bottom: 5px;
+  }
+
+  .pricing-perks li::before {
+    content: "✦ ";
+    color: var(--accent-lilac);
+    font-weight: 700;
+  }
+
+  .pricing-action {
+    text-align: right;
+    min-width: 200px;
+  }
+
+  .pricing-amount {
+    font-size: 32px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    color: var(--text-white);
+    line-height: 1.1;
+  }
+
+  .pricing-sub {
+    font-size: 12px;
+    color: var(--text-muted-purple);
+    margin-bottom: 14px;
   }
 
   /* Callout boxes */
@@ -576,6 +782,7 @@
     }
     main.content { padding: 28px 20px 64px 20px; }
     .pipeline { grid-template-columns: 1fr; }
+    .pricing-action { text-align: left; }
   }
 </style>
 </head>
@@ -618,6 +825,22 @@
     <a class="nav-link" href="#tamper-engine">9-Point Integrity Engine</a>
     <a class="nav-link" href="#self-healing">Hitbox &amp; World Self-Healing</a>
   </div>
+
+  <div class="nav-section">
+    <div class="nav-heading">Licensing</div>
+    <a class="nav-link" href="#get-astraea">Get Astraea v1</a>
+  </div>
+
+  <div class="sidebar-buy-card">
+    <div class="sidebar-buy-header">
+      <span class="sidebar-buy-title">Astraea v1</span>
+      <span class="sidebar-buy-price">1,000 R$</span>
+    </div>
+    <p class="sidebar-buy-desc">Instant <code>.rbxm</code> delivery, lifetime updates &amp; Discord support.</p>
+    <a class="sidebar-buy-btn" href="https://discord.gg/YOUR_INVITE" target="_blank" rel="noopener noreferrer">
+      <span>✦ Buy via Discord</span>
+    </a>
+  </div>
 </aside>
 
 <main class="content">
@@ -627,6 +850,16 @@
     <div class="crumb">ASTRAEA ANTICHEAT / ARCHITECTURE</div>
     <h1>Astraea Anticheat</h1>
     <p class="subtitle">A strictly typed (<code>--!strict</code>, <code>--!optimize 2</code>) server-authoritative anti-cheat and client self-healing architecture engineered for high-concurrency Roblox experiences.</p>
+
+    <div class="hero-cta-row">
+      <a class="btn-primary-cosmic" href="https://discord.gg/YOUR_INVITE" target="_blank" rel="noopener noreferrer">
+        <span>✦ Get Astraea v1</span>
+        <span class="btn-price-pill">1,000 R$</span>
+      </a>
+      <a class="btn-secondary-cosmic" href="#quickstart">
+        <span>Quickstart Guide →</span>
+      </a>
+    </div>
 
     <div class="pipeline">
       <div class="pipe-card">
@@ -1041,6 +1274,33 @@ part:GetPropertyChangedSignal(<span class="st">"Size"</span>):Connect(<span clas
     </div>
   </section>
 
+  <!-- 13. LICENSING & PURCHASE -->
+  <section id="get-astraea" class="doc-section">
+    <div class="crumb">ASTRAEA ANTICHEAT / LICENSING</div>
+    <h2>Get Astraea Anticheat v1</h2>
+    <p>Purchase a full production license for your Roblox games via our Discord storefront with automated Robux checkout and instant <code>.rbxm</code> delivery.</p>
+
+    <div class="pricing-card">
+      <div class="pricing-info">
+        <span class="pricing-badge">Commercial Game License</span>
+        <div class="pricing-title">Astraea Anticheat v1 — Full Suite</div>
+        <ul class="pricing-perks">
+          <li>Server-authoritative kinematic, orientation &amp; spherecast engine</li>
+          <li>Hardened client self-healing &amp; 9-point integrity guard</li>
+          <li>Unlimited experiences owned by your account or Roblox group</li>
+          <li>Free v1.x updates &amp; priority integration support in Discord</li>
+        </ul>
+      </div>
+      <div class="pricing-action">
+        <div class="pricing-amount">1,000 R$</div>
+        <div class="pricing-sub">One-time Robux purchase</div>
+        <a class="btn-primary-cosmic" href="https://discord.gg/YOUR_INVITE" target="_blank" rel="noopener noreferrer">
+          <span>✦ Purchase in Discord</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
 </main>
 
 <aside class="toc">
@@ -1057,6 +1317,7 @@ part:GetPropertyChangedSignal(<span class="st">"Size"</span>):Connect(<span clas
   <a href="#client-setup">Client CONFIG &amp; Toggles</a>
   <a href="#tamper-engine">9-Point Integrity Engine</a>
   <a href="#self-healing">Hitbox &amp; World Guards</a>
+  <a href="#get-astraea">Get Astraea v1</a>
 </aside>
 
 <script>
