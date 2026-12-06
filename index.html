@@ -219,8 +219,8 @@
     color: var(--text-white);
   }
 
-  .sidebar-buy-price {
-    font-size: 11.5px;
+  .sidebar-buy-badge {
+    font-size: 10.5px;
     font-weight: 700;
     color: #f5d0fe;
     background: rgba(147, 51, 234, 0.35);
@@ -264,7 +264,7 @@
   main.content {
     flex: 1;
     max-width: 920px;
-    padding: 48px 56px 100px 56px;
+    padding: 48px 56px 64px 56px;
     position: relative;
     z-index: 5;
   }
@@ -332,16 +332,6 @@
     transform: translateY(-2px);
     filter: brightness(1.08);
     box-shadow: 0 8px 28px rgba(192, 132, 252, 0.55);
-  }
-
-  .btn-price-pill {
-    font-size: 12px;
-    font-weight: 700;
-    padding: 2px 8px;
-    border-radius: 999px;
-    background: rgba(10, 7, 24, 0.55);
-    color: #f5d0fe;
-    border: 1px solid rgba(245, 208, 254, 0.3);
   }
 
   .btn-secondary-cosmic {
@@ -521,7 +511,7 @@
 
   .pricing-action {
     text-align: right;
-    min-width: 200px;
+    min-width: 210px;
   }
 
   .pricing-amount {
@@ -532,9 +522,17 @@
     line-height: 1.1;
   }
 
+  .pricing-alt {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--accent-lavender);
+    margin-top: 4px;
+  }
+
   .pricing-sub {
     font-size: 12px;
     color: var(--text-muted-purple);
+    margin-top: 2px;
     margin-bottom: 14px;
   }
 
@@ -734,6 +732,30 @@
     to { opacity: 1; transform: translateY(0); }
   }
 
+  /* Footer */
+  footer.doc-footer {
+    margin-top: 48px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border-nebula);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-size: 12.5px;
+    color: var(--text-muted-purple);
+  }
+
+  footer.doc-footer a {
+    color: var(--accent-lavender);
+    text-decoration: none;
+    transition: color 0.15s ease;
+  }
+
+  footer.doc-footer a:hover {
+    color: var(--text-white);
+  }
+
   /* Right On-This-Page TOC */
   aside.toc {
     width: 225px;
@@ -780,7 +802,7 @@
       border-right: none;
       border-bottom: 1px solid var(--border-nebula);
     }
-    main.content { padding: 28px 20px 64px 20px; }
+    main.content { padding: 28px 20px 48px 20px; }
     .pipeline { grid-template-columns: 1fr; }
     .pricing-action { text-align: left; }
   }
@@ -828,17 +850,17 @@
 
   <div class="nav-section">
     <div class="nav-heading">Licensing</div>
-    <a class="nav-link" href="#get-astraea">Get Astraea v1</a>
+    <a class="nav-link" href="#get-astraea">Pricing &amp; Licensing</a>
   </div>
 
   <div class="sidebar-buy-card">
     <div class="sidebar-buy-header">
       <span class="sidebar-buy-title">Astraea v1</span>
-      <span class="sidebar-buy-price">1,000 R$</span>
+      <span class="sidebar-buy-badge">Commercial</span>
     </div>
-    <p class="sidebar-buy-desc">Instant <code>.rbxm</code> delivery, lifetime updates &amp; Discord support.</p>
+    <p class="sidebar-buy-desc">Instant <code>.rbxm</code> delivery, lifetime v1 updates &amp; Discord support.</p>
     <a class="sidebar-buy-btn" href="https://discord.gg/MTyE5yAVYA" target="_blank" rel="noopener noreferrer">
-      <span>✦ Buy via Discord</span>
+      <span>✦ Join Discord</span>
     </a>
   </div>
 </aside>
@@ -852,9 +874,11 @@
     <p class="subtitle">A strictly typed (<code>--!strict</code>, <code>--!optimize 2</code>) server-authoritative anti-cheat and client self-healing architecture engineered for high-concurrency Roblox experiences.</p>
 
     <div class="hero-cta-row">
-      <a class="btn-primary-cosmic" href="https://discord.gg/YOUR_INVITE" target="_blank" rel="noopener noreferrer">
+      <a class="btn-primary-cosmic" href="https://discord.gg/MTyE5yAVYA" target="_blank" rel="noopener noreferrer">
         <span>✦ Get Astraea v1</span>
-        <span class="btn-price-pill">1,000 R$</span>
+      </a>
+      <a class="btn-secondary-cosmic" href="#get-astraea">
+        <span>View Pricing</span>
       </a>
       <a class="btn-secondary-cosmic" href="#quickstart">
         <span>Quickstart Guide →</span>
@@ -1276,9 +1300,9 @@ part:GetPropertyChangedSignal(<span class="st">"Size"</span>):Connect(<span clas
 
   <!-- 13. LICENSING & PURCHASE -->
   <section id="get-astraea" class="doc-section">
-    <div class="crumb">ASTRAEA ANTICHEAT / LICENSING</div>
-    <h2>Get Astraea Anticheat v1</h2>
-    <p>Purchase a full production license for your Roblox games via our Discord storefront with automated Robux checkout and instant <code>.rbxm</code> delivery.</p>
+    <div class="crumb">ASTRAEA ANTICHEAT / PRICING &amp; LICENSING</div>
+    <h2>Pricing &amp; Licensing</h2>
+    <p>Purchase a full production license for your Roblox games via our Discord server with instant <code>.rbxm</code> delivery.</p>
 
     <div class="pricing-card">
       <div class="pricing-info">
@@ -1292,14 +1316,19 @@ part:GetPropertyChangedSignal(<span class="st">"Size"</span>):Connect(<span clas
         </ul>
       </div>
       <div class="pricing-action">
-        <div class="pricing-amount">1,000 R$</div>
-        <div class="pricing-sub">One-time Robux purchase</div>
-        <a class="btn-primary-cosmic" href="https://discord.gg/YOUR_INVITE" target="_blank" rel="noopener noreferrer">
+        <div class="pricing-amount">750 R$</div>
+        <div class="pricing-sub">One-time license</div>
+        <a class="btn-primary-cosmic" href="https://discord.gg/MTyE5yAVYA" target="_blank" rel="noopener noreferrer">
           <span>✦ Purchase in Discord</span>
         </a>
       </div>
     </div>
   </section>
+
+  <footer class="doc-footer">
+    <span>&copy; 2026 Astraea Anticheat. All rights reserved.</span>
+    <span><a href="https://discord.gg/MTyE5yAVYA" target="_blank" rel="noopener noreferrer">Discord Community</a> &middot; Astraea v1.0</span>
+  </footer>
 
 </main>
 
@@ -1317,7 +1346,7 @@ part:GetPropertyChangedSignal(<span class="st">"Size"</span>):Connect(<span clas
   <a href="#client-setup">Client CONFIG &amp; Toggles</a>
   <a href="#tamper-engine">9-Point Integrity Engine</a>
   <a href="#self-healing">Hitbox &amp; World Guards</a>
-  <a href="#get-astraea">Get Astraea v1</a>
+  <a href="#get-astraea">Pricing &amp; Licensing</a>
 </aside>
 
 <script>
